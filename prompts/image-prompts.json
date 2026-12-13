@@ -1,0 +1,269 @@
+[
+  {
+    "id": "dental-chair",
+    "filename": "dental-chair.jpg",
+    "subject": "Empty dental chair and overhead operating light",
+    "used_in": [
+      "C01",
+      "D01"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "Public domain",
+    "author": null,
+    "local_path": "assets/reference-photos/dental-chair.jpg",
+    "prompt": null
+  },
+  {
+    "id": "cbct-unit",
+    "filename": "cbct-unit.jpg",
+    "subject": "Illustrative panoramic and cone-beam imaging unit",
+    "used_in": [
+      "D02"
+    ],
+    "aspect": "9:16",
+    "status": "generated",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "AI-generated still",
+    "author": null,
+    "local_path": "assets/flow/reference/cbct-unit.jpg",
+    "prompt": "9:16 aspect ratio. Photorealistic clinical studio photograph for a general dental education film. Show a single generic upright panoramic and cone-beam imaging unit in an empty contemporary imaging bay. Depict its narrow upright support column, compact overhead rotating assembly with opposed source and detector, open standing space, head supports, chin rest and paired handgrips. Use a generic, unbranded design that does not imitate any manufacturer's product, with no markings. Full-height three-quarter front view, straight verticals, eye-level 50 mm lens at f/8, whole unit inside the central 80 percent of the portrait frame. Pale wall and seamless floor, soft daylight from camera left with a narrow edge light separating the white casing from the wall. No tunnel gantry, patient table or extra machinery. Cool white balance, restrained blue-gray palette, physically realistic materials and soft contact shadows. Leave clean margins for compositing. No text, numbers, labels, logos, watermarks or promotional graphics. No people, faces, hands, mouths, patient data, blood or tissue.",
+    "prompt_note": "The shipped still was generated from this exact prompt.",
+    "source_file": null,
+    "generator": "Grok Bot built-in image generation (AI-generated, illustrative)",
+    "credit_caption": "Illustrative, AI-generated"
+  },
+  {
+    "id": "intraoral-scanner",
+    "filename": "intraoral-scanner.jpg",
+    "subject": "Intraoral optical scanner in its cradle",
+    "used_in": [
+      "D02"
+    ],
+    "aspect": "9:16",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY 4.0",
+    "author": null,
+    "local_path": "assets/reference-photos/intraoral-scanner.jpg",
+    "prompt": null
+  },
+  {
+    "id": "surgical-handpiece",
+    "filename": "surgical-handpiece.png",
+    "subject": "Oral surgery handpiece with sectioning bur and external irrigation",
+    "used_in": [
+      "C04",
+      "D05"
+    ],
+    "aspect": "1:1",
+    "status": "flow-generated",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "AI-generated still",
+    "author": null,
+    "local_path": "assets/flow/reference/surgical-handpiece.png",
+    "prompt": "1:1 aspect ratio. Photorealistic clinical studio photograph for a general dental education film. One stainless-steel electric oral surgery handpiece for tooth sectioning, with an angled compact head, a slender straight fissure bur seated in the chuck and a fine external irrigation tube following the neck toward the bur. Rest the handpiece diagonally across a matte pale blue sterile tray, coupling at lower right and unobstructed working end at upper left. Slightly elevated side view, 90 mm macro lens at f/11, focus stacked from the bur flutes to the textured grip. Large diffused overhead softbox and a narrow white reflection along the polished steel. No implant, loose parts or spray. Cool white balance, restrained blue-gray palette, physically realistic materials and soft contact shadows. Leave clean margins for compositing. No text, numbers, labels, logos, watermarks or promotional graphics. No people, faces, hands, mouths, patient data, blood or tissue.",
+    "source_file": "Surgical_handpiece_on_sterile_tray_5865b407.jpg",
+    "generator": "Google Flow \u00b7 Nano Banana 3 (AI-generated, illustrative)",
+    "credit_caption": "Illustrative, AI-generated"
+  },
+  {
+    "id": "elevators",
+    "filename": "elevators.jpg",
+    "subject": "Three curved dental elevators",
+    "used_in": [
+      "C05",
+      "D06"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY-SA 4.0",
+    "author": null,
+    "local_path": "assets/reference-photos/elevators.jpg",
+    "prompt": null
+  },
+  {
+    "id": "forceps",
+    "filename": "forceps.jpg",
+    "subject": "Dental extraction forceps with angled beaks",
+    "used_in": [
+      "C05",
+      "D06"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY-SA 3.0",
+    "author": null,
+    "local_path": "assets/reference-photos/forceps.jpg",
+    "prompt": null
+  },
+  {
+    "id": "sutures",
+    "filename": "sutures.jpg",
+    "subject": "Curved surgical needles with attached suture material",
+    "used_in": [
+      "C06",
+      "D07"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "Public domain",
+    "author": null,
+    "local_path": "assets/reference-photos/sutures.jpg",
+    "prompt": null
+  },
+  {
+    "id": "explorer",
+    "filename": "explorer.jpg",
+    "subject": "Curved tip of a dental explorer",
+    "used_in": [
+      "C08",
+      "D09"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY-SA 3.0",
+    "author": null,
+    "local_path": "assets/reference-photos/explorer.jpg",
+    "prompt": null
+  },
+  {
+    "id": "high-speed-handpiece",
+    "filename": "high-speed-handpiece.jpg",
+    "subject": "High-speed dental turbine handpiece",
+    "used_in": [
+      "C10",
+      "D11"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY 4.0",
+    "author": null,
+    "local_path": "assets/reference-photos/high-speed-handpiece.jpg",
+    "prompt": null
+  },
+  {
+    "id": "burs",
+    "filename": "burs.jpg",
+    "subject": "Assorted diamond dental burs",
+    "used_in": [
+      "D11"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY-SA 3.0",
+    "author": null,
+    "local_path": "assets/reference-photos/burs.jpg",
+    "prompt": null
+  },
+  {
+    "id": "detector-dye",
+    "filename": "detector-dye.png",
+    "subject": "Caries detector dye in a dispensing well with microbrush",
+    "used_in": [
+      "C11",
+      "D12"
+    ],
+    "aspect": "1:1",
+    "status": "flow-generated",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "AI-generated still",
+    "author": null,
+    "local_path": "assets/flow/reference/detector-dye.png",
+    "prompt": "1:1 aspect ratio. Photorealistic clinical studio photograph for a general dental education film. An unmarked dental dropper bottle beside a white ceramic dispensing palette on a cool gray clinical worktop. A single tiny pool of vivid violet caries detector dye sits neatly inside one recessed well. A disposable white microbrush rests diagonally across the rim, its fine flocked tip stained violet. The bottle stands behind and to the left, its cap closed. Compose a tight triangular group in the middle two thirds of the square. Use a 100 mm macro lens, high three-quarter view at f/8, broad diffused side light with a crisp meniscus highlight. No red liquid, spill or splatter. Cool white balance, restrained blue-gray palette, physically realistic materials and soft contact shadows. Leave clean margins for compositing. No text, numbers, labels, logos, watermarks or promotional graphics. No people, faces, hands, mouths, patient data, blood or tissue.",
+    "source_file": "Caries_detector_dye_on_palette_6a9750ba.jpg",
+    "generator": "Google Flow \u00b7 Nano Banana 3 (AI-generated, illustrative)",
+    "credit_caption": "Illustrative, AI-generated"
+  },
+  {
+    "id": "etch-and-bond",
+    "filename": "etch-and-bond.png",
+    "subject": "Etching gel dispenser and dental bonding agent with applicator",
+    "used_in": [
+      "C12",
+      "D13"
+    ],
+    "aspect": "1:1",
+    "status": "flow-generated",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "AI-generated still",
+    "author": null,
+    "local_path": "assets/flow/reference/etch-and-bond.png",
+    "prompt": "1:1 aspect ratio. Photorealistic clinical studio photograph for a general dental education film. A matched tabletop still life for two distinct dental materials on a pale blue sterile tray. At left, one small translucent syringe filled with blue etching gel, a blunt curved dispensing tip angled inward and a flat thumb plunger. At right, a short opaque amber bonding-agent bottle with a black cap, a tiny ivory mixing well with one clear drop of adhesive, and a dry disposable microbrush. Keep the two groups separated by a narrow empty lane for an editorial divider. Straight overhead 85 mm macro lens at f/11, even focus across both groups, softbox above left, subtle fill from the right. No hypodermic needle, dental composite guns or loose liquid. Cool white balance, restrained blue-gray palette, physically realistic materials and soft contact shadows. Leave clean margins for compositing. No text, numbers, labels, logos, watermarks or promotional graphics. No people, faces, hands, mouths, patient data, blood or tissue.",
+    "source_file": "Dental_materials_on_sterile_tray_901e2ec0.jpg",
+    "generator": "Google Flow \u00b7 Nano Banana 3 (AI-generated, illustrative)",
+    "credit_caption": "Illustrative, AI-generated"
+  },
+  {
+    "id": "composite-syringes",
+    "filename": "composite-syringes.jpg",
+    "subject": "Capped screw-plunger syringes of tooth-colored dental composite",
+    "used_in": [
+      "D14"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "Public domain",
+    "author": null,
+    "local_path": "assets/reference-photos/composite-syringes.jpg",
+    "prompt": null
+  },
+  {
+    "id": "led-curing-light",
+    "filename": "led-curing-light.png",
+    "subject": "LED dental curing light standing in its base",
+    "used_in": [
+      "C13",
+      "D14"
+    ],
+    "aspect": "1:1",
+    "status": "found",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "CC BY-SA 3.0",
+    "author": null,
+    "local_path": "assets/reference-photos/led-curing-light.png",
+    "prompt": null
+  },
+  {
+    "id": "articulating-paper",
+    "filename": "articulating-paper.png",
+    "subject": "Blue and red articulating paper in holders among examination instruments",
+    "used_in": [
+      "C14",
+      "D16"
+    ],
+    "aspect": "1:1",
+    "status": "flow-generated",
+    "source_url": null,
+    "file_page_url": null,
+    "license": "AI-generated still",
+    "author": null,
+    "local_path": "assets/flow/reference/articulating-paper.png",
+    "prompt": null,
+    "source_file": "Forceps_holding_blue_articulatin\u2026_59cd82f3.jpg",
+    "generator": "Google Flow \u00b7 Nano Banana 3 (AI-generated, illustrative)",
+    "credit_caption": "Illustrative, AI-generated"
+  }
+]

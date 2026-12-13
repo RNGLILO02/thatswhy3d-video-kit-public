@@ -1,0 +1,218 @@
+[
+  {
+    "id": "S01",
+    "start": 0,
+    "frames": 72,
+    "caption": "Two dental treatments\nGeneral overview · not a treatment plan",
+    "transition": "12-frame",
+    "source": "examples/cinematic-stills/stills/S01_quiet_suite.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S02",
+    "start": 72,
+    "frames": 66,
+    "caption": "Local anesthesia",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S02_local_anesthesia.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false,
+    "rack": [
+      18,
+      39
+    ]
+  },
+  {
+    "id": "S03",
+    "start": 138,
+    "frames": 54,
+    "caption": "Incision and gum flap",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S03_flap_instruments.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S04",
+    "start": 192,
+    "frames": 60,
+    "caption": "Sectioning if needed",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S04_surgical_handpiece.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S05",
+    "start": 252,
+    "frames": 72,
+    "caption": "Elevators loosen · forceps lift",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S05_elevator_forceps.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false,
+    "rack": [
+      25,
+      45
+    ]
+  },
+  {
+    "id": "S06",
+    "start": 324,
+    "frames": 84,
+    "caption": "Rinse the socket\nSutures if needed",
+    "transition": "12-frame",
+    "source": "examples/cinematic-stills/stills/S06_rinse_and_sutures.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false,
+    "rack": [
+      33,
+      51
+    ]
+  },
+  {
+    "id": "S07",
+    "start": 408,
+    "frames": 102,
+    "caption": "Healing varies\nDays · clot\nWeeks · gum\nMonths · bone",
+    "transition": "Clean",
+    "source": "examples/cinematic-stills/stills/S07_healed_ridge.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S08",
+    "start": 510,
+    "frames": 72,
+    "caption": "Exam and X-ray",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S08_exam.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S09",
+    "start": 582,
+    "frames": 72,
+    "caption": "Local anesthesia · rubber dam",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S09_rubber_dam.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S10",
+    "start": 654,
+    "frames": 66,
+    "caption": "Removing decay with a bur",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S10_high_speed_bur.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false,
+    "rack": [
+      14,
+      32
+    ]
+  },
+  {
+    "id": "S11",
+    "start": 720,
+    "frames": 54,
+    "caption": "Optional caries detector dye",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S11_detector_dye.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false
+  },
+  {
+    "id": "S12",
+    "start": 774,
+    "frames": 72,
+    "caption": "Etch · rinse · bond",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/stills/S12_etch_and_bond.png",
+    "fallback": false,
+    "kind": "AI",
+    "reason": "",
+    "placeholder": false,
+    "rack": [
+      26,
+      46
+    ]
+  },
+  {
+    "id": "S13",
+    "start": 846,
+    "frames": 60,
+    "caption": "Composite in layers",
+    "transition": "10-frame",
+    "source": "examples/cinematic-stills/placeholders/S13.png",
+    "fallback": true,
+    "kind": "placeholder",
+    "reason": "reference not included",
+    "placeholder": true
+  },
+  {
+    "id": "S14",
+    "start": 906,
+    "frames": 60,
+    "caption": "LED light cures each layer",
+    "transition": "8-frame",
+    "source": "examples/cinematic-stills/placeholders/S14.png",
+    "fallback": true,
+    "kind": "placeholder",
+    "reason": "reference not included",
+    "placeholder": true
+  },
+  {
+    "id": "S15",
+    "start": 966,
+    "frames": 84,
+    "caption": "Shape · polish · check bite",
+    "transition": "8-frame",
+    "source": "assets/flow/reference/articulating-paper.jpg",
+    "fallback": true,
+    "kind": "AI",
+    "reason": "missing",
+    "placeholder": false,
+    "rack": [
+      32,
+      52
+    ]
+  },
+  {
+    "id": "S16",
+    "start": 1050,
+    "frames": 120,
+    "caption": "Healed extraction site\nRestored tooth",
+    "transition": "End",
+    "source": "examples/cinematic-stills/stills/S07_healed_ridge.png",
+    "fallback": true,
+    "kind": "AI",
+    "reason": "missing",
+    "placeholder": false
+  }
+]

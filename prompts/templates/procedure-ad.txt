@@ -1,0 +1,15 @@
+Make {{OUTPUT}} — a {{DURATION}} vertical ad for {{PRODUCT}}.
+Project folder: {{PROJECT}}.
+Format: 1080x1920, 30 fps, H.264 yuv420p, AAC 48 kHz, full bleed, beats about 0.8–2 s.
+Grade: {{GRADE}}. Type: 1–3 words per beat. Disclaimer on every frame: "{{DISCLAIMER}}".
+
+3D: Three.js, frame-accurate, no wall-clock time. PBR (MeshPhysicalMaterial) for {{HERO}}. Studio lighting (room environment, key, rim, soft shadows), depth of field, motion blur from motion rather than a clock. Model {{HERO}} procedurally. No external copyrighted meshes.
+Beats:
+{{BEATS}}
+End card holds at least 1.5 s with the title, a small brand line if wanted, and a credits line naming the stills tool, Three.js, and the disclaimer.
+
+Stills: intercut {{STILL_COUNT}} plates from {{STILLS_DIR}}. Turn each into a depth-parallax move (Depth Anything V2 Small, ONNX, local). If the file is a half-size JPEG, upscale to 1530x2720 and say so. Label illustrative plates.
+
+Sound: original {{BPM}} BPM bed synthesized locally, hits on the type, peak <= -1 dBFS, about -14 LUFS. No hosted speech API.
+
+QA: render, then check ffprobe, loudness, the disclaimer on every frame, and neighbouring frames inside each 3D beat. Write one render script. Skills live in skills/ (threejs-procedural, depth-parallax, music-sfx, ffmpeg-finishing, render-qa).

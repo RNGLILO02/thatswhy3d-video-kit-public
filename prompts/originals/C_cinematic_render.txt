@@ -1,0 +1,135 @@
+NOTE: In this kit, example folders live under examples/. <project-root>/examples/procedure-ad is the flagship. <project-root>/examples/treatment-motion, examples/cinematic-stills and examples/treatment-explainer are the earlier pieces. Reference photographs are not included. Home-directory skill paths in the original session were replaced with skills/.
+
+C_cinematic
+Render brief for the later edit
+
+39.0 seconds   /   1,170 frames   /   1080 × 1920   /   30 fps   /   silent
+16 stills   /   two separate examples   /   one clinic
+
+The film opens on the empty chair. Follow the lamp’s oval into a gloved hand, move closer through steel, water and thread, then rest on a closed gum ridge. At 17.0 s cut to a different tooth. Let the cobalt dam, violet dye and blue curing light lead into the warm neutral enamel of the finished restoration. The last shot holds both outcomes together.
+
+Sources and scope
+
+Work only under <project-root>, including caches, browser profiles, temporary files and QA. Keep the edit offline. No uploads, sends, publishing, paid calls or system installs. Preserve the original C project and output.
+
+Start this later edit with the 16 local PNGs listed in cinematic/shots.json. Each filename is relative to the project root. They are intended as Nano Banana 3 stills from Google Flow, images only. The flow_prompt fields are for still creation in a separate step. This edit uses supplied stills only. Flag any missing or rejected plate by ID. The files in assets/flow and assets/real are visual references only. None is slated for inclusion.
+
+Use HyperFrames with HTML, CSS and GSAP as in C_treatment_motion. Build a separate composition under cinematic/ with local dependencies, font and media. Use one paused, registered GSAP timeline with a 39-second composition duration. Derive every cut from start_frame and duration_s in shots.json. Treat the first frame as 0 and the end as exclusive. Use distinct layers for the photo, local focus masks, optical transitions, chapter and step text, then disclosures. Keep all typography outside camera transforms.
+
+Picture and motion
+
+Use the full portrait canvas. Preserve the oval bokeh and restrained horizontal flares of the anamorphic look without squeezing the image or adding bars. Match graphite upholstery, cool steel, amber practicals and upper-left key light across the cut. Protect ivory enamel and pink gum color. Keep the blue LED glow local to S14 and its entrance.
+
+Fill the frame proportionally. Scale percentages are relative to the initial cover fit. Translate in output pixels, positive x right, positive y down. Prefer the subject as the pivot and adjust for the actual crop so no edge shows. Ease moves with sine.inOut, with no overshoot. Hold the opening three frames before the first move. Where a near edge can be cleanly separated, mask it for subtle 2.5D parallax with a softer, slower background. Omit parallax if it reveals a seam. Keep anatomy, instruments and hands rigid.
+
+For a rack focus, mask two readable details on the same still and exchange 0–5 px of feathered defocus. A focus transition softens only the image over the last four frames, cuts on matching detail, then resolves the next image over its first four frames. A light leak is a single low-opacity edge glow across the cut, half its frames on each side, peaking below 18% opacity. No white flash, strobe or repeated LED pulse. Every transition uses time already in the two shots. Keep overlays sharp. Frame cues within a shot are local unless a global time is given.
+
+Edit list
+
+Read the quoted copy as post-production text. A slash separates text groups and never appears on screen.
+
+S01   0.0–2.4 s   72 frames   “Two dental treatments” / “General overview · not a treatment plan”
+      Push 103% to 109% toward the headrest. Let the near tray edge drift 8 px left against the chair.
+      12-frame amber light leak from the right. Match the lamp oval to the syringe thumb ring.
+
+S02   2.4–4.6 s   66 frames   “Local anesthesia”
+      Push 104% to 110%. Rack focus from the syringe ring to the reflected back cusp over local frames 18–39.
+      8-frame focus transition matching the gloved grip to the next hand position.
+
+S03   4.6–6.4 s   54 frames   “Incision and gum flap”
+      Pan right across the tray at 108% scale, moving the plate from x +26 to −26 px. Finish on the rounded elevator.
+      8-frame focus transition from the elevator edge to the surgical bur.
+
+S04   6.4–8.4 s   60 frames   “Sectioning if needed”
+      Push 103% to 111% along the barrel toward the stationary bur. Keep the irrigation outlet in frame.
+      8-frame focus transition along the same diagonal into the elevator shaft.
+
+S05   8.4–10.8 s   72 frames   “Elevators loosen · forceps lift”
+      Slide right at 108%, x +24 to −24 px. Rack from elevator to forceps over frames 25–45.
+      8-frame focus transition matching the cool glint on the forceps to the rinse droplet.
+
+S06   10.8–13.6 s   84 frames   “Rinse the socket” / “Sutures if needed”
+      At 108%, drift down from y +28 to −28 px. Transfer focus from droplet to thread over frames 33–51.
+      12-frame warm edge leak following the arc of the thread into the closed ridge.
+
+S07   13.6–17.0 s   102 frames   “Healing varies” / “Days · clot” / “Weeks · gum” / “Months · bone”
+      Pull back 110% to 103% from the smooth ridge in the first 72 frames. Hold the full timeline for the remaining 30.
+      Clean chapter cut at 17.0 s. Switch viewpoint and tooth without dissolving the two examples together.
+
+S08   17.0–19.4 s   72 frames   “Exam and X-ray”
+      Push 103% to 108% toward the fissure. Settle by frame 54 while the schematic bitewing stays fixed below.
+      8-frame focus transition aligned on the same pair of near cusps as the blue dam appears.
+
+S09   19.4–21.8 s   72 frames   “Local anesthesia · rubber dam”
+      Pull back 111% to 103% to reveal the clamp and blue folds. Keep the fissure centered.
+      8-frame focus transition from a glint on the clamp to the high-speed handpiece head.
+
+S10   21.8–24.0 s   66 frames   “Removing decay with a bur”
+      Push 104% to 111% toward the gap between bur and enamel. Rack from head to tip over frames 14–32.
+      8-frame focus transition matching the bur tip to the violet microbrush.
+
+S11   24.0–25.8 s   54 frames   “Optional caries detector dye”
+      At 108%, pan along the brush from x −20 to +20 px. Settle on the violet bead against the ivory crown.
+      8-frame focus transition from the violet bead to blue etching gel on the tray.
+
+S12   25.8–28.2 s   72 frames   “Etch · rinse · bond”
+      Track right at 109%, x +29 to −29 px. Shift focus from gel to adhesive over frames 26–46.
+      8-frame focus transition matching the adhesive highlight to the composite increment.
+
+S13   28.2–30.2 s   60 frames   “Composite in layers”
+      Push 104% to 110% toward the ivory increment. End on the contour of the adjacent cusp.
+      10-frame soft blue light leak from the upper right, motivated by the curing light.
+
+S14   30.2–32.2 s   60 frames   “LED light cures each layer”
+      Drift up at 107%, y −18 to +18 px. Hold a steady localized blue reflection across the cusp.
+      8-frame focus transition carrying the blue reflection into the articulating paper.
+
+S15   32.2–35.0 s   84 frames   “Shape · polish · check bite”
+      Pan right at 109%, x +27 to −27 px. Rack from the strip edge to the polished cusp over frames 32–52.
+      8-frame focus transition matching the restored cusp to the clean right-hand result view.
+
+S16   35.0–39.0 s   120 frames   “Healed extraction site” / “Restored tooth”
+      Pair the clean S07 still on the left with S16 on the right in post. Pull both views from 108% to 100% of their fitted crops over 30 frames, then lock for 90 frames.
+      End on the fully lit pair, both result labels, credit, AI disclosure and footer. No fade or extra frames.
+
+Type and graphic cues
+
+Follow C_treatment_motion/look.css and DESIGN.md for the graphic layer. Use local Manrope Variable from C_treatment_motion/film/manrope.woff2. Keep 84 px side margins. A mist-white (#f5faf9) header with C’s fine teal rule carries centered navy (#122f49) 64 px bold chapter type at y 170–300 and teal (#006c70) 44 px medium steps at y 310–430. Feather the lower edge into the photograph. Leave the picture center unobstructed. Use power2.out for an 8-frame step entrance with a 10 px rise. Replace the previous step at the cut. Keep the chapter heading still between steps.
+
+S01     Show “Two dental treatments” and “General overview · not a treatment plan” from frame 0. Use C’s 38 px intro line.
+S02–07  Hold “Wisdom tooth extraction” above the current step.
+S06     Stack the two phrases. Give the first teal emphasis for 42 frames, then the second for 42 frames. Keep both legible.
+S07     Use “Healing varies” in the step line. Lay out “Days · clot”, “Weeks · gum” and “Months · bone” as three columns on a fine teal rule on a mist-white strip at y 1190–1410. Reveal left to right at local frames 0, 15 and 30. Hold all three through the end. The image shows the healed endpoint only. Avoid exact recovery promises.
+S08–15  Hold “Cavity restoration” above the steps. At 17.0 s reset the chapter heading and remove the entire healing graphic. In S08 place C’s invented bitewing from C_treatment_motion/molar.svg, group #bitewing with its dependencies, below the crown as a small graphic at y 1190–1420. Keep it visibly schematic. Never use a patient X-ray.
+S09     Emphasize “Local anesthesia” first, then “rubber dam” at local frame 36. The still shows isolation after anesthesia.
+S12     Read the materials in order. Move a short underline across “Etch”, “rinse” and “bond” at frames 0, 24 and 48.
+S13–14  The two stills represent one layer and its cure. Keep the wording “each layer” visible in S14.
+S15     Begin with emphasis on “Shape · polish”. Shift emphasis to “check bite” at local frame 36 as the paper comes into focus. The dam is already out.
+S16     Replace the chapter with “Results”. Set the clean S07 ridge at left and the new S16 crown at right in separate 444 × 790 px windows starting at x 84 and 552, y 390. Keep a 24 px mist-white gutter. Never join the anatomy into one mouth. Center “Healed extraction site” below the left image and “Restored tooth” below the right at y 1200, 38 px semibold. Balance the left label over two lines if needed. No timeline or clinical tools in either window.
+
+Disclosures and finish
+
+Keep “Illustrative, AI-generated” on every still, including the empty chair, all transitions and the final pair. Use C’s pale teal chip with dark type at 30 px, centered at y 1540. On S16 place one chip under each corresponding label at that same height. Add the centered credit “AI-generated imagery · Nano Banana 3 in Google Flow” at y 1390 on the mist-white field in 32 px navy. The two labels, both chips and credit must be fully opaque and stationary from 36.0 through 39.0 s, global frames 1080–1169 inclusive. This gives a 3.0 s hold inside S16. Omit the old photo credits because the edit uses no Commons photos.
+
+Keep “Educational visualization · not medical advice” fixed in 36 px navy on an opaque white footer beginning at y 1652, with text at y 1680–1740, from frame 0 through frame 1169. No fades or light effects cross the footer.
+
+Before delivery
+
+Reject any still with identifiable faces or reflections, names, records, text, brands, logos, watermarks, extra fingers, fused instruments or implausible anatomy. Show no blood, gore, open wounds, exposed bone, visible incisions, punctures or graphic tissue. Keep the two examples distinct and preserve the conditional wording for sectioning, sutures and dye.
+
+Inspect crops, type contrast, timing, chapter boundaries and the 90-frame hold locally. Use the project-local HyperFrames CLI to check and render the new composition only. If rendering fails, run npx hyperframes doctor with the local installation. Deliver H.264 MP4, yuv420p, high quality, square pixels, constant 30 fps, no audio. Verify dimensions, duration, frame count and absence of an audio stream with ffprobe. Check first and last frames and every transition for clipped labels, doubled tools, mask seams and disclosure gaps.
+
+Output   out/C_cinematic.mp4
+
+
+=== ADDENDUM (supersedes conflicting parts of the brief above) ===
+STATE: Step 2. The first 12 stills are NOW GENERATED and sit in <project-root>/examples/cinematic-stills/stills/ under the exact shots.json filenames (S01_quiet_suite.png ... S12_etch_and_bond.png, 1530x2720 PNG, 9:16). Flow hit its usage limit, so S13-S16 are MISSING for now. Render the full film now using TEMPORARY FALLBACKS for S13-S16, built so that dropping real stills into examples/cinematic-stills/stills/ with the shots.json filenames (S13_composite_layers.png, S14_led_cure.png, S15_bite_check.png, S16_restored_tooth.png) and re-running ONE command swaps them in automatically.
+READ ALL EXISTING STILLS FIRST (view S01-S12; they are real files). Notes from my review — adapt framing to what the images actually contain, not to the original prompts:
+- S02 shows a syringe in a gloved hand plus a dental mirror reflecting teeth (no face). S03 shows scalpel + periosteal elevator on a tray (no blood). S05 forceps in a gloved hand over an elevator on a teal drape. S06 irrigation syringe with a drop + a curved suture needle on teal drape. S08 explorer probing a molar fissure in a mouth macro (gloved fingers only). S09 rubber dam clamp on an isolated molar. S10 high-speed handpiece with bur over the dam-isolated molar. S11 microbrush with violet dye on the molar. S12 etchant syringe + amber bonding bottle + microbrush on a steel tray.
+- KNOWN MISMATCH S07 ("healed ridge"): the still shows a molar tooth sitting on a pink gum ridge, i.e. a tooth IS visible at upper-left, with a tooth-free smooth ridge curving across the right/lower part. Do NOT present that tooth as the healed extraction site. For S07 frame/crop (animation start/end, scale/translate) onto the tooth-free smooth ridge on the right half and keep the tooth out of or at the very edge of the frame/out of focus; caption "Healing varies" (days · weeks · months milestones as text chips are fine). For the end pair in S16, the left panel "Healed extraction site" must use a tooth-free crop of S07's ridge (verify by viewing the crop: no tooth visible) — if no clean tooth-free crop is possible, use a clearly tooth-free graded crop and say so in the summary.
+- S09/S10/S11 show the isolated tooth on blue dam with clamp: fine. 
+FALLBACKS (temporary, clearly marked in the build config with fallback:true, and replaced automatically when the real still exists): 
+ S13 = <project-root>/assets/reference-photos/composite-syringes.jpg ; S14 = <project-root>/assets/reference-photos/led-curing-light.png ; S15 = <project-root>/assets/flow/reference/articulating-paper.png ; S16 = S07-derived: polished restored-tooth treatment — build the restored-tooth right panel from the S09/S10/S11 tooth or an S07 tooth crop with a subtle polish (soft specular sweep highlight gliding across the enamel, gentle glow), placed beside the tooth-free ridge panel. Photos are different aspect/resolution: contain/cover them on a graded, blurred copy of themselves as background so they fill 1080x1920 sensibly (no stretching; do not upscale tiny images awkwardly — if low resolution, use a smaller framed card over a blurred backdrop). COLOUR-GRADE all fallbacks to the film look (teal shadows, amber highlights, grain, vignette, subtle anamorphic horizontal flare) with an ffmpeg/PIL/CSS pipeline so they sit with the AI stills; for S14 add a soft blue glow bloom at the light tip animating on a pulse. Fallback S13 (a studio photo of composite syringes on white) should be graded and sit on a dark graded backdrop.
+RE-RENDER COMMAND: create <project-root>/examples/cinematic-stills/render.sh (executable) — one command, run from anywhere: 'bash <project-root>/examples/cinematic-stills/render.sh' — that (1) detects which of S13-S16 real stills exist in examples/cinematic-stills/stills/ (and are not the fallback), (2) rebuilds the composition using real stills where present and graded fallbacks otherwise, (3) updates the labels/credits accordingly (credits line only lists real-photo fallbacks actually used; AI chip on all AI stills), (4) renders <project-root>/out/C_cinematic.mp4 (1080x1920, H.264 yuv420p, 30 fps, silent or with an AAC silent track — silent like C), (5) prints which stills were real vs fallback. Test it by running it once now (the fallback render) and, to prove the swap works, test with a DUMMY copy in a temp scratch dir only (do NOT leave dummy files in examples/cinematic-stills/stills/; e.g. verify the detection logic by running the detector with STILLS_DIR overridden to a temp folder containing a copy of S12 renamed S13_composite_layers.png, check it reports S13 real, then delete the temp folder).
+LABELS: persistent footer on every frame: "Educational visualization · not medical advice", plus early line "General overview · not a treatment plan". Chip "Illustrative, AI-generated" visible on every AI-generated still (S01-S12 and the real S13-S16 when swapped in; the fallback flow PNG S15 as well). Real Wikimedia fallback photos (S13 public domain, S14 CC BY-SA 3.0) must NOT be labelled AI; credit them in the end credits (from <project-root>/assets/reference-photos/CREDITS.md, no misstating) — credits/AI-note block held >= 2.2 s before the end. End pair labels exactly "Healed extraction site" and "Restored tooth". No identifiers, no names/dates, nothing graphic. Also write <project-root>/out/C_cinematic_credits.txt.
+QA: extract >=14 frames spanning all 16 shots (mid-shot and a few transitions), view each yourself, fix clipping/overlap/unreadable captions/mismatched images/tooth visible in the 'healed site' panel/too-dark frames, re-render. ffprobe: 1080x1920, h264, 30 fps, duration 37-40 s. Finish with a short summary listing which shots used fallbacks, issues and the exact re-render command.

@@ -1,0 +1,6 @@
+Plan only. Do not generate images and do not render.
+Turn {{STORYBOARD}} into a {{DURATION_RANGE}} cinematic shot list for {{PRODUCT}}.
+Write {{SHOTS_JSON}} with format 1080x1920, fps 30, a look bible (lens, grade, lighting, set, negatives), a disclaimer, and shots. Each shot: id, chapter, start_frame, duration_s, description, camera_move, transition_out, caption, filename under stills/, and a full still-image prompt (subject, framing, lens, grade, negatives: no text, no logos, no faces, no blood).
+Total duration is the sum of the shots and must sit inside {{DURATION_RANGE}}.
+Also write a render brief that tells the next run how to animate those stills. Images only in the prompts. Motion is a later step.
+Read skills/shot-planning and skills/image-prompting.

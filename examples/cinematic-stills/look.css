@@ -1,0 +1,53 @@
+@font-face{font-family:Atlas;src:url(manrope.woff2) format("woff2");font-weight:200 800}
+*{box-sizing:border-box}
+body{margin:0;color:#122f49;font-family:Atlas,sans-serif;font-weight:560}
+#cinematic{position:relative;width:1080px;height:1920px;background:#f5faf9;overflow:hidden;text-align:center}
+.shot,.heading,.step,.aux,.chip,.leak,#results{opacity:0}
+#S01,#h0,#t1{opacity:1}
+.shot,.camera,.plate,.focus,.leak,.optics,.pair{position:absolute;inset:0;width:1080px;height:1920px}
+.shot,.pair,.window{overflow:hidden}
+.plate,.focus{object-fit:cover}
+.tray{position:absolute;left:570px;top:1260px}
+.leak{background:radial-gradient(ellipse 66% 56% at 108% 39%,#ffdfa1 0%,#ff9b45 44%,transparent)}
+#arc{background:radial-gradient(ellipse 78% 47% at 106% 70%,#ffe4b9,#f99751 44%,transparent)}
+#blue{background:radial-gradient(ellipse 66% 50% at 97% 25%,#93e4ff,#337eff 50%,transparent)}
+#led{position:absolute;left:205px;top:477px;width:420px;height:390px;background:radial-gradient(ellipse,#efffff 0%,#9ee3ff 5%,#459dff 11%,#2367f899 28%,transparent 69%)}
+#led::before{content:'';position:absolute;inset:180px -150px;background:radial-gradient(ellipse,#ccfcff99,#5aafff55 18%,transparent 70%)}
+.scene-content{display:flex;position:relative;width:100%;height:100%;flex-direction:column;align-items:center;padding:137px 84px 0}
+#veil{position:absolute;inset:0 0 auto;height:490px;background:linear-gradient(#f5faf9 0 78%,#f5faf9ed 82%,#f5faf975 91%,transparent 100%)}
+.ornament{height:50px;display:flex;align-items:center;gap:26px}
+.ornament i{width:93px;background:#87b8b8;height:3px;border-radius:4px}
+.titles,.steps{display:grid;place-items:center;position:relative;width:100%}
+.titles{margin-top:8px;height:90px}
+.heading,.step{grid-area:1/1;white-space:nowrap}
+.heading{font-size:64px;font-weight:800;letter-spacing:-2.7px;line-height:1.24}
+.steps{height:110px;margin-top:8px}
+.step{font-size:44px;font-weight:600;letter-spacing:-1.1px;line-height:1.19;color:#006c70}
+#t1{font-size:38px;letter-spacing:-.7px;font-weight:560}
+.step .rest{color:#496373}
+.step .active{color:#006c70;font-weight:750}
+#t6{width:100%;background:linear-gradient(#f5faf9 80%,transparent)}
+#t6 span{display:block}
+#t12{display:flex;align-items:center;gap:15px;position:relative}
+#t12 span{width:108px}
+#t12 b{font-weight:500;width:10px}
+#bar{position:absolute;bottom:-12px;left:15px;width:78px;height:4px;border-radius:4px;background:#006c70}
+#healing{position:absolute;top:1190px;width:1080px;height:220px;background:#f5faf9;display:grid;grid-template-columns:repeat(3,1fr);padding:0 84px;align-items:center}
+#healing::before{content:'';position:absolute;left:236px;right:236px;height:3px;top:77px;background:#85babb}
+.milestone{opacity:0;position:relative;font-size:36px;font-weight:650;letter-spacing:-.7px;padding-top:51px}
+.milestone::before{content:'';position:absolute;top:8px;left:calc(50% - 13px);width:16px;height:16px;border:5px solid #d6efeb;border-radius:50%;background:#006c70;outline:6px solid #f5faf9}
+.milestone strong{font-weight:780;color:#006c70}
+#exam{position:absolute;left:381px;top:1196px;width:318px;height:224px;border-radius:24px;box-shadow:0 3px 20px #06192f59;outline:4px solid #dceceb}
+.chip{position:absolute;top:1510px;height:60px;line-height:58px;white-space:nowrap;font-size:30px;font-weight:650;letter-spacing:.1px;background:#dceceb;border:1px solid #b6d5d3;border-radius:30px;width:408px;left:336px;color:#24555e}
+.pair{background:#f5faf9}
+.window{width:444px;height:790px;position:absolute;top:390px;left:84px}
+.right{left:552px}
+.view,.view img,.gloss{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gloss{mask-image:radial-gradient(ellipse 46% 21% at 50% 49%,black 42%,transparent)}
+.shine{width:165px;height:100%;background:linear-gradient(100deg,transparent 34%,#fffeef59,transparent 66%)}
+#results{position:absolute;inset:0}
+.result{position:absolute;top:1200px;width:444px;font-size:38px;letter-spacing:-1.2px;font-weight:650;line-height:54px}
+#results .chip{opacity:1}
+#credits{position:absolute;top:1390px;transform:translateY(-50%);width:100%;font-size:32px;line-height:44px;letter-spacing:-.6px}
+#credits .photo{color:#285663;font-size:28px;line-height:39px;letter-spacing:-.3px}
+footer{position:absolute;top:1652px;left:0;width:1080px;height:268px;padding-top:30px;font-size:36px;line-height:54px;background:white;border-top:2px solid #dfece9;letter-spacing:-.45px}

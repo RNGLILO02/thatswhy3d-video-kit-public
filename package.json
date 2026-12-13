@@ -1,0 +1,22 @@
+{
+  "name": "thatswhy3d-video-kit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Open-source kit for short vertical 3D motion ads. Flagship: an 18.5s dental procedure ad.",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "download-models": "bash scripts/download-models.sh",
+    "upscale-stills": "python3 scripts/upscale-stills.py",
+    "scan": "bash scripts/scan-secrets.sh",
+    "build:procedure-ad": "bash examples/procedure-ad/build.sh",
+    "render:procedure-ad": "bash examples/procedure-ad/render.sh",
+    "smoke:procedure-ad": "SMOKE=1 bash examples/procedure-ad/render.sh",
+    "render:treatment-motion": "bash examples/treatment-motion/render.sh",
+    "render:cinematic": "bash examples/cinematic-stills/render.sh",
+    "narrate": "bash scripts/narrate.sh"
+  }
+}

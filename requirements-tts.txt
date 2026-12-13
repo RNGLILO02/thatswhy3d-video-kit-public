@@ -1,0 +1,11 @@
+# Optional local narration. The flagship procedure ad does not use these.
+#   bash scripts/download-models.sh --kokoro
+#   .venv/bin/pip install -r requirements-tts.txt
+# Tested: kokoro-onnx 0.6.1, onnxruntime 1.32.0, numpy 2.5.5, Python 3.13.
+# kokoro-onnx 0.6.1 requires Python >=3.10,<3.14: use a 3.12 or 3.13 .venv.
+# Run with: npm run narrate -- "text" out/line.wav  (uses .venv/bin/python)
+# scripts/narrate.py needs Kokoro.from_session (kokoro-onnx 0.6).
+# kokoro-onnx pulls in phonemizer and espeakng-loader (GPL-3.0); see CREDITS.md.
+kokoro-onnx>=0.6.1,<0.7
+soundfile>=0.12
+onnx>=1.16

@@ -1,0 +1,43 @@
+<defs>
+ <g id="neighbor" transform="translate(282 780) scale(.79 .93) translate(-540 -790)">
+  <use href="#healthy" stroke="#99674c" stroke-width="18" opacity=".27" fill="none" clip-path="url(#under)"/>
+  <use href="#enamel"/>
+  <path d="M491 525Q536 546 589 525L551 545L537 569L525 544Z" fill="#d0c3a9"/>
+ </g>
+ <path id="wbody" d="M524 537C588 551 612 480 682 508C769 542 737 629 707 691C662 780 748 960 684 1032C637 1086 621 903 566 865C484 809 467 1097 399 1047C350 1011 404 816 368 715C341 639 306 594 350 537C396 476 471 526 524 537Z"/>
+ <g id="angled" transform="translate(714 815) rotate(-32) scale(.82) translate(-540 -790)">
+  <use href="#wbody" fill="url(#iv)" stroke="#718792" stroke-width="6"/>
+  <path d="M356 562Q387 504 462 532T574 543Q675 477 710 558" fill="none" stroke="#fff" stroke-width="10"/>
+  <path d="M499 587C569 626 615 533 669 557C723 583 681 646 667 712C646 814 724 978 673 1012C637 966 630 866 574 833C483 780 458 993 410 1022C388 999 434 831 396 700C375 636 347 561 426 564Q456 566 499 587Z" fill="url(#dn)" stroke="#cb9048" stroke-width="4"/>
+  <path d="M397 581Q418 559 499 597C569 635 623 541 670 570" stroke="#ffe8af" stroke-width="6" fill="none"/>
+  <path d="M420 997Q470 772 425 658Q417 624 444 648Q531 748 631 636Q650 610 639 654Q606 732 670 990C605 833 616 764 521 780Q467 786 420 997Z" fill="url(#pu)" stroke="#ae6361" stroke-width="4"/>
+  <path d="M449 670Q531 754 620 668" stroke="#ffb5a2" stroke-width="6" fill="none"/>
+  <path d="M494 529Q529 544 576 525L549 546L538 567L528 546Z" fill="#c6bda8"/>
+ </g>
+ <clipPath id="topHalf"><path d="M100 100H1000V528L100 1090Z"/></clipPath>
+ <clipPath id="rootHalf"><path d="M100 1090L1000 528V1140H100Z"/></clipPath>
+ <path id="socket" d="M500 755C539 793 571 829 617 904C672 993 680 1095 762 1064C807 1046 742 930 787 919C830 907 915 999 945 937C970 867 850 800 806 725Q703 718 500 755Z"/>
+ <path id="flapShape" d="M889 709C850 692 814 646 778 610C752 583 683 561 652 583C625 602 643 642 680 650C761 665 738 766 886 773Z"/>
+ <g id="flap" filter="url(#contact)">
+  <use href="#flapShape" fill="url(#gm)" stroke="#c68983" stroke-width="4"/>
+  <path d="M653 599Q699 565 773 619Q839 694 880 712" stroke="#ffe6d8" stroke-width="8" fill="none"/>
+ </g>
+ <path id="healedGum" d="M458 718C512 676 586 683 644 697S806 721 911 706L916 783Q829 778 729 788T461 776Z"/>
+ <g id="ridge"><use href="#foundation"/><use href="#neighbor"/></g>
+ <g id="bed">
+  <use href="#bone"/><use href="#gums"/>
+  <use href="#socket" fill="#f3e8d8" stroke="#ccac8f" stroke-width="7"/>
+  <path id="socketGap" d="M505 744Q637 636 794 677L818 712Q753 726 658 779L527 769Z" fill="#eff8f6"/>
+  <use href="#neighbor"/>
+ </g>
+ <g id="loop" fill="none" stroke="#254960" stroke-width="6">
+  <path d="M-19 -18C-37 33 31 53 24 6Q23 -11 2 -17Q-14 -24 -20 -10Q-21 -1 -6 0L18 -39M-6 0L-32 -36"/>
+ </g>
+ <g id="sample">
+  <path d="M0 75H270V298Q270 320 246 320H24Q0 320 0 298Z" fill="url(#bn)" stroke="#c6ab90" stroke-width="4"/>
+  <path d="M2 75H268V298Q268 318 246 318H24Q2 318 2 298Z" fill="url(#pores)"/>
+ </g>
+ <path id="profile" d="M34 75C72 116 60 308 103 279Q130 258 131 203Q139 173 156 230C196 342 208 234 217 162Q224 95 240 75Z"/>
+ <path id="leftGum" d="M-4 60Q-4 39 15 38Q59 30 88 64Q99 82 72 92H11Q-4 95 -4 80Z"/>
+ <path id="rightGum" d="M274 60Q274 39 255 38Q211 30 182 64Q171 82 198 92H259Q274 95 274 80Z"/>
+</defs>

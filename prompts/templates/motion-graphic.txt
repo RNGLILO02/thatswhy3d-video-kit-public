@@ -1,0 +1,7 @@
+Build a silent {{DURATION}} motion graphic for {{PRODUCT}}.
+Project: {{PROJECT}}. Output: {{OUTPUT}} at 1080x1920, H.264 yuv420p, 30 fps.
+Follow the shot list in {{STORYBOARD}}. Build the hero as original SVG (or another vector you write), animated with GSAP inside HyperFrames. One paused timeline. Stills are stationary insets on a matte, contain-fit, never stretched.
+Every generated still carries the chip "Illustrative, AI-generated".
+If a reference photograph is missing, use a labeled placeholder and say so in the credits. Do not download clinical images. Do not invent creator credits.
+End credits hold at least 2 s. Write a credits text file next to the mp4.
+Read skills/shot-planning and skills/render-qa. Keep caches inside the kit.

@@ -1,0 +1,7 @@
+Build a narrated explainer for {{PRODUCT}}, {{DURATION}} , 1080x1920, 30 fps, AAC 48 kHz.
+Project: {{PROJECT}}. Output: {{OUTPUT}}.
+Follow {{STORYBOARD}} for shots, on-screen lines, and the narration script.
+Picture: same system as the silent motion graphic (SVG or procedural art, GSAP, HyperFrames). Generated stills are labeled illustrative. Reference photographs are optional and are not shipped here. Never use a patient radiograph. An invented diagram must look like a diagram.
+Voice: local Kokoro only (scripts/narrate.py, voice bm_george unless the brief names another shipped voice). No hosted speech API. Mix under the bed, then measure loudness.
+Disclaimer on screen for the whole film. Credits hold at least 2 s.
+Read skills/brief-writing, skills/music-sfx, and skills/render-qa.

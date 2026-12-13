@@ -1,0 +1,49 @@
+<defs>
+ <path id="healthy" d="M476 518C522 534 543 551 605 519C684 468 746 506 759 574C774 645 714 693 716 772C718 850 751 1027 701 1069C655 1107 644 954 591 871C560 820 525 820 492 875C435 966 423 1097 374 1070C322 1041 369 884 362 771C359 698 293 608 334 542C363 494 416 483 476 518Z"/>
+ <path id="dent" d="M458 568C515 596 563 590 620 560C676 532 720 565 706 624C696 672 682 713 692 779C696 836 725 1015 693 1044C672 1042 653 907 609 852C561 790 509 790 469 859C420 938 407 1054 383 1045C356 1011 396 840 386 763C382 712 343 630 367 580Q392 536 458 568Z"/>
+ <path id="nerve" d="M391 1024C419 880 425 784 415 713Q388 604 422 634Q454 678 499 681L577 680Q636 677 660 623Q672 610 667 656C638 773 663 854 692 1025C653 915 633 799 581 775C553 761 515 761 486 778C433 809 422 936 391 1024Z"/>
+ <g id="enamel">
+  <use href="#healthy" stroke="#779199" stroke-width="5" fill="url(#iv)"/>
+  <use href="#dent" fill="url(#dn)" stroke="#c68e4c" stroke-width="4"/>
+  <path d="M340 580Q362 481 471 532T611 532Q699 480 740 570" stroke="#fff" stroke-width="10" fill="none"/>
+  <path d="M373 584Q400 548 461 578Q536 614 625 570Q670 547 695 591M391 958Q399 880 396 788M693 944Q690 869 681 784" stroke="#ffedb9" stroke-width="6" fill="none" opacity=".76"/>
+  <use href="#nerve" fill="url(#pu)" stroke="#af5f5e" stroke-width="4"/>
+  <path d="M427 664Q448 694 498 694L588 693Q630 689 645 666" fill="none" stroke="#ffb5a2" stroke-width="5"/>
+ </g>
+ <path id="hole" d="M476 518C497 547 469 587 502 610Q523 624 570 612C609 603 586 547 605 519"/>
+ <path id="defect" d="M476 518C497 547 469 587 502 610Q523 624 570 612C609 603 586 547 605 519L605 449H476Z"/>
+ <mask id="excavated" maskUnits="userSpaceOnUse" x="262" y="410" width="550" height="710">
+  <rect x="262" y="410" width="550" height="710" fill="white"/><use href="#defect" fill="black"/>
+ </mask>
+ <path id="caries" d="M475 516Q496 528 512 526L528 537L539 529L548 535L568 528L605 517C586 547 609 603 570 612Q523 624 502 610C469 587 497 547 475 516Z"/>
+ <g id="stain"><use href="#caries" stroke="#653516" stroke-width="5" fill="url(#rot)"/><path d="M481 520L517 535L532 552L542 538L555 545L601 520" stroke="#492a1c" stroke-width="8" fill="none"/></g>
+ <mask id="burMask" maskUnits="userSpaceOnUse" x="450" y="470" width="190" height="180">
+  <rect x="450" y="470" width="190" height="180" fill="white"/>
+  <path id="cutAway" d="M540 494L540 559Q490 531 495 590Q550 586 582 590L581 526" stroke="#000" stroke-width="76" fill="none" stroke-linecap="round"/>
+ </mask>
+ <g id="mainTooth">
+  <use href="#healthy" stroke="#987256" stroke-width="17" opacity=".32" fill="none" clip-path="url(#under)"/>
+  <g mask="url(#excavated)"><use href="#enamel"/></g>
+  <use href="#hole" fill="none" stroke="#b37e4b" stroke-width="4"/>
+ </g>
+ <clipPath id="under"><rect x="0" y="707" width="1080" height="450"/></clipPath>
+ <g id="foundation"><use href="#bone"/><use href="#gums"/></g>
+ <path id="increment" d="M487 573Q535 562 593 573C594 596 587 609 570 612Q523 624 502 610Q488 602 487 573Z"/>
+ <path id="finish" d="M476 518C522 534 543 551 605 519Q594 533 593 573Q535 562 487 573Q487 531 476 518Z"/>
+ <g id="composite" stroke="#bfac8a" stroke-width="3" fill="url(#resin)"><use href="#increment"/><use href="#finish"/></g>
+ <g id="bitewing">
+  <rect width="430" height="302" rx="30" fill="#203849" stroke="#496476" stroke-width="5"/>
+  <g fill="#9eb3bd" stroke="#d4dee0" stroke-width="22">
+   <use href="#healthy" transform="translate(-103 -175) scale(.59)"/>
+   <use href="#healthy" transform="translate(-371 -165) scale(.59)"/>
+   <use href="#healthy" transform="translate(165 -186) scale(.59)"/>
+   <use href="#healthy" transform="translate(-123 353) scale(.59 -.59)"/>
+   <use href="#healthy" transform="translate(-390 355) scale(.59 -.59)"/>
+   <use href="#healthy" transform="translate(145 349) scale(.59 -.59)"/>
+  </g>
+  <use href="#nerve" transform="translate(-103 -175) scale(.59)" fill="#516b7a"/>
+  <use href="#nerve" transform="translate(-123 353) scale(.59 -.59)" fill="#516b7a"/>
+  <use href="#caries" transform="translate(-103 -175) scale(.59)" fill="#314254"/>
+ </g>
+ <clipPath id="filmFrame"><rect id="filmWindow" y="0" width="430" height="302" rx="30"/></clipPath>
+</defs>

@@ -1,0 +1,26 @@
+{
+  "name": "e_procedure_ad",
+  "version": "1.0.0",
+  "description": "Example from thatswhy3d-video-kit",
+  "main": "index.js",
+  "scripts": {
+    "build": "bash build.sh",
+    "render": "bash render.sh",
+    "smoke": "SMOKE=1 bash render.sh",
+    "depth": "python3 depth.py",
+    "music": "python3 music.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.41",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.180.0"
+  }
+}

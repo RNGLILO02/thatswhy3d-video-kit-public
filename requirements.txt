@@ -1,0 +1,6 @@
+# Python packages used to render the procedure ad and prepare stills.
+# Versions that produced the original film, on Python 3.13: numpy 2.5.5, pillow 13.0.0, onnxruntime 1.32.0.
+# The ranges below install on Python 3.12 and 3.13.
+numpy>=2.1,<3
+pillow>=10
+onnxruntime>=1.20

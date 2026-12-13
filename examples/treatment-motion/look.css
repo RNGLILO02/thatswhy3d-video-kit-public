@@ -1,0 +1,31 @@
+@font-face{font-family:Atlas;src:url(manrope.woff2) format("woff2");font-weight:200 800}
+*{box-sizing:border-box}
+body{margin:0;color:#122f49;font-family:Atlas,sans-serif;font-weight:560}
+#treatment{position:relative;width:1080px;height:1920px;background:#f5faf9;overflow:hidden}
+#mist{position:absolute;inset:-12px;background:radial-gradient(ellipse 66% 33% at 50% 42%,#cde9e6,rgba(218,239,236,.58) 58%,transparent 100%),linear-gradient(180deg,#fcfefd,#f1f8f6 76%,#fafcfb)}
+.scene-content{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;height:100%;padding:152px 84px 0}
+.ornament{height:50px;display:flex;align-items:center;gap:26px}
+.ornament i{width:93px;background:#87b8b8;height:3px;border-radius:4px}
+.titles,.steps,.photoArea{display:grid;place-items:center;width:100%;position:relative}
+.heading,.label,.inset,#credits{grid-area:1/1;white-space:nowrap;opacity:0}
+#h0,#l0,#im1{opacity:1}
+.titles{margin-top:16px;height:83px}
+.heading{font-size:64px;font-weight:800;letter-spacing:-2.7px;line-height:1.24}
+.steps{margin-top:9px;height:62px}
+.label{font-size:44px;font-weight:640;letter-spacing:-1.1px;line-height:1.32;color:#006c70}
+#l0{font-size:38px;letter-spacing:-.7px;font-weight:560}
+.spacer{height:798px}
+.photoArea{height:290px}
+.inset{min-width:420px;position:relative;display:flex;align-items:center;justify-content:center;gap:22px}
+#im8{margin-left:437px}
+.plate{position:relative;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:22px;box-shadow:0 12px 32px #244a5217,0 1px 5px #25435624}
+.plate img{display:block;object-fit:contain;background:#f0f3f4;border-radius:13px}
+.placard{position:absolute;right:26px;top:58px;background:#98998a;width:21px;height:33px}
+.chip{position:absolute;top:101%;margin-top:13px;font-size:29px;font-weight:650;letter-spacing:.1px;background:#dceceb;border:1px solid #b6d5d3;border-radius:25px;padding:7px 21px;color:#24555e}
+.pointers{position:absolute;inset:0;overflow:visible}
+#art{position:absolute;inset:0;stroke-linecap:round;stroke-linejoin:round}
+#credits{font-size:38px;font-weight:760;text-align:center;line-height:1.6;max-width:912px;overflow:hidden;text-overflow:ellipsis}
+#credits div,#credits small{display:block;overflow:hidden;text-overflow:ellipsis}
+#credits div{font-weight:560;font-size:36px}
+#credits small{font-size:31px;color:#006c70}
+footer{position:absolute;top:1652px;left:0;width:1080px;height:268px;padding-top:30px;font-size:36px;line-height:54px;background:white;border-top:2px solid #dfece9;color:#29485c;text-align:center;letter-spacing:-.45px}

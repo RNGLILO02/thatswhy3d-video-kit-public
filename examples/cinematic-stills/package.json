@@ -1,0 +1,17 @@
+{
+  "name": "c-cinematic",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.41",
+    "puppeteer-core": "^26.1.0"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 build.py",
+    "render": "bash render.sh",
+    "sources": "python3 sources.py"
+  }
+}

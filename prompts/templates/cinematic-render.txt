@@ -1,0 +1,7 @@
+Render {{OUTPUT}} from {{SHOTS_JSON}}.
+1080x1920, 30 fps, duration taken from the shot list, HyperFrames, one paused GSAP timeline.
+Stills are PNGs at 1530x2720 named in the shot list. If only half-size JPEGs exist, run the upscale fallback and record that it is not the original export.
+Missing shots get an explicit fallback (another plate, or a drawn placeholder). Dropping a real PNG in later and re-running one command must swap it in. Reject a file that is a byte copy of the fallback.
+Persistent disclaimer. Illustrative chip on generated plates. End hold at least 2 s. Credits mention only the sources actually used, and never invent a creator name.
+Write the render script so it runs from anywhere inside the kit. Then run the timing check and a swap test.
+Read skills/image-prompting, skills/ffmpeg-finishing, and skills/render-qa.
